@@ -25,9 +25,9 @@ USO: sherlock "usuario"
 USERSEARCH
 ==========
 
-Con usersearch.ai podemos buscar informacion acerca de muchas cosas, tiene la version gratuita y la de pago.
+Con UserSearch.com podemos buscar informacion acerca de muchas cosas, tiene la version gratuita y la de pago.
 
-Link: https://usersearch.ai/
+Link: https://usersearch.com/
 
 ![Diagrama explicativo](./imagen3.png)
 
